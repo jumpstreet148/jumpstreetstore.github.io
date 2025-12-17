@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JumpStreetStore</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: radial-gradient(circle at top, #1a1a1a, #000);
+      color: #ffffff;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .hero {
+      text-align: center;
+      animation: fadeIn 1.5s ease;
+    }
+
+    /* LOGO REDONDO */
+    .hero img {
+      width: 230px;              /* más grande */
+      height: 230px;
+      border-radius: 50%;        /* redondo */
+      object-fit: cover;
+      border: 4px solid #a100ff; /* borde morado */
+      box-shadow: 0 0 25px rgba(255, 0, 255, 0.6);
+      margin-bottom: 25px;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      letter-spacing: 3px;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      color: #cccccc;
+      margin-bottom: 6px;
+    }
+
+    .hero span {
+      font-size: 1rem;
+      color: #aaa;
+    }
+
+    .btn {
+      margin-top: 35px;
+      padding: 14px 45px;
+      font-size: 1.1rem;
+      font-weight: bold;
+      border: none;
+      border-radius: 30px;
+      background: linear-gradient(135deg, #a100ff, #ff00cc);
+      color: #fff;
+      cursor: pointer;
+      box-shadow: 0 0 20px rgba(255, 0, 255, 0.5);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .btn:hover {
+      transform: scale(1.08);
+      box-shadow: 0 0 35px rgba(255, 0, 255, 0.9);
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(25px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="hero">
+
+    <img src="img/fto jumpstreet pagina web.png" alt="JumpStreetStore Logo">
+
+    <h1>JUMPSTREETSTORE</h1>
+
+    <p>Flow urbano • Zapatillas G5 • Solo Santiago</p>
+    <span>@_.jumpstreetstore._</span>
+
+    <br>
+    <button class="btn" onclick="location.href='catalogo.html'">
+      CATÁLOGO
+    </button>
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Catálogo | JumpStreetStore</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: radial-gradient(circle at top, #1a1a1a, #000);
+      color: white;
+    }
+
+    h1 {
+      text-align: center;
+      margin-top: 40px;
+      font-size: 38px;
+      letter-spacing: 2px;
+    }
+
+    .volver {
+      display: block;
+      text-align: center;
+      margin: 15px 0 30px;
+      font-size: 20px;
+      color: #b100ff;
+      text-decoration: none;
+      transition: transform 0.2s ease, color 0.2s ease;
+    }
+
+    .volver:hover {
+      transform: scale(1.1);
+      color: #e066ff;
+    }
+
+    .linea {
+      height: 2px;
+      background: linear-gradient(90deg, transparent, #b100ff, transparent);
+      margin-bottom: 40px;
+    }
+
+    .catalogo {
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+      flex-wrap: wrap;
+      padding: 40px;
+    }
+
+    .card {
+      background: #111;
+      padding: 25px;
+      border-radius: 16px;
+      text-align: center;
+      width: 360px;
+    }
+
+    /* CAJA DE IMAGEN */
+    .img-box {
+      width: 320px;
+      height: 320px;
+      margin: auto;
+      padding: 8px;
+      background: white;
+      box-shadow: 0 0 30px rgba(161, 0, 255, 0.7);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .img-box:hover {
+      transform: translateY(-12px);
+      box-shadow: 0 0 45px rgba(161, 0, 255, 1);
+    }
+
+    .img-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .nombre {
+      margin-top: 20px;
+      font-size: 20px;
+      color: #b100ff;
+    }
+
+    .precio {
+      margin-top: 8px;
+      font-size: 18px;
+      font-weight: bold;
+    }
+
+    footer {
+      margin-top: 60px;
+      padding: 20px;
+      text-align: center;
+      font-size: 14px;
+      color: #aaa;
+      border-top: 1px solid #333;
+    }
+
+    @media (max-width: 768px) {
+      .card {
+        width: 100%;
+      }
+
+      .img-box {
+        width: 280px;
+        height: 280px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <h1>CATÁLOGO</h1>
+  <a href="index.html" class="volver">← Volver al inicio</a>
+  <div class="linea"></div>
+
+  <section class="catalogo">
+
+    <div class="card">
+      <div class="img-box">
+        <img src="img/nike af1 blancas.png" alt="Air Force 1 White">
+      </div>
+      <div class="nombre">Air Force 1 White</div>
+      <div class="precio">$60.000</div>
+    </div>
+
+    <div class="card">
+      <div class="img-box">
+        <img src="img/nike shox negras.png" alt="Nike Shox Black">
+      </div>
+      <div class="nombre">Nike Shox Black</div>
+      <div class="precio">$75.000</div>
+    </div>
+
+    <div class="card">
+      <div class="img-box">
+        <img src="img/R4 black.Jpg" alt="Jordan 4 Black">
+      </div>
+      <div class="nombre">Jordan 4 Black</div>
+      <div class="precio">$80.000</div>
+    </div>
+
+  </section>
+
+  <footer>
+    © 2025 JumpStreetStore · Santiago, Chile
+  </footer>
+
+</body>
+</html>
